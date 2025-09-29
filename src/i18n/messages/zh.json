@@ -1,0 +1,147 @@
+{
+  "metadata": {
+    "title": "从犹豫到流利，自信交流 | LingoKey - AI驱动的语言学习平台",
+    "description": "LingoKey 是一个AI驱动的语言学习平台，提供沉浸式AI环境、智能润色、母语释义和地道表达学习，帮助您建立真实的语言交流自信。",
+    "keywords": "LingoKey, AI语言学习, 沉浸式AI环境, 智能润色, 母语释义, 地道表达, 自信交流"
+  },
+  "features": {
+    "rephraser": "智能润色",
+    "explainer": "母语释义",
+    "learner": "地道表达学习",
+    "immersive_environment": "沉浸式AI环境",
+    "native_feedback": "母语级反馈",
+    "confidence_building": "建立真实自信"
+  },
+  "hero": {
+    "title": "从犹豫到流利，自信交流",
+    "subtitle": "在沉浸式AI环境中掌握地道表达，建立真实的语言交流自信",
+    "cta": "开始学习之旅"
+  },
+  "user": {
+    "sign_in": "登录",
+    "sign_out": "退出登录",
+    "credits": "学习积分",
+    "api_keys": "API 密钥",
+    "my_orders": "我的订阅",
+    "user_center": "用户中心",
+    "admin_system": "管理后台",
+    "dashboard": "学习面板",
+    "learning_progress": "学习进度"
+  },
+  "sign_modal": {
+    "sign_in_title": "登录",
+    "sign_in_description": "登录您的账户",
+    "sign_up_title": "注册",
+    "sign_up_description": "创建新账户",
+    "email_title": "邮箱",
+    "email_placeholder": "请输入您的邮箱",
+    "password_title": "密码",
+    "password_placeholder": "请输入您的密码",
+    "forgot_password": "忘记密码？",
+    "or": "或",
+    "continue": "继续",
+    "no_account": "还没有账户？",
+    "email_sign_in": "使用邮箱登录",
+    "google_sign_in": "使用 Google 登录",
+    "github_sign_in": "使用 GitHub 登录",
+    "close_title": "关闭",
+    "cancel_title": "取消"
+  },
+  "my_orders": {
+    "title": "我的订阅",
+    "description": "在 LingoKey 上的学习订阅记录。",
+    "no_orders": "未找到订阅记录",
+    "tip": "",
+    "activate_order": "激活订阅",
+    "actived": "已激活",
+    "join_discord": "加入学习社区",
+    "read_docs": "查看学习指南",
+    "table": {
+      "order_no": "订单号",
+      "email": "邮箱",
+      "product_name": "产品名称",
+      "amount": "金额",
+      "paid_at": "支付时间",
+      "github_username": "GitHub 用户名",
+      "status": "状态",
+      "manage_billing": "管理账单",
+      "interval": "周期",
+      "interval_month": "月付",
+      "interval_year": "年付",
+      "interval_one_time": "一次性"
+    }
+  },
+  "my_credits": {
+    "title": "我的学习积分",
+    "left_tip": "剩余学习积分: {left_credits}",
+    "no_credits": "没有学习积分记录",
+    "recharge": "获取积分",
+    "table": {
+      "trans_no": "交易号",
+      "trans_type": "交易类型",
+      "credits": "积分",
+      "updated_at": "更新时间",
+      "status": "状态",
+      "expired_at": "过期时间",
+      "created_at": "创建时间"
+    }
+  },
+  "api_keys": {
+    "title": "API 密钥",
+    "tip": "管理您的LingoKey API密钥，用于集成AI语言学习功能到您的应用中",
+    "no_api_keys": "没有 API 密钥",
+    "create_api_key": "创建 API 密钥",
+    "table": {
+      "name": "名称",
+      "key": "密钥",
+      "created_at": "创建时间"
+    },
+    "form": {
+      "name": "名称",
+      "name_placeholder": "API 密钥名称",
+      "submit": "提交"
+    }
+  },
+  "blog": {
+    "title": "学习中心",
+    "description": "语言学习技巧、AI功能更新和学习资源",
+    "read_more_text": "了解更多"
+  },
+  "my_invites": {
+    "title": "推荐好友",
+    "description": "邀请朋友一起学习，共同进步",
+    "no_invites": "未找到邀请记录",
+    "my_invite_link": "我的邀请链接",
+    "edit_invite_link": "编辑邀请链接",
+    "copy_invite_link": "复制邀请链接",
+    "invite_code": "邀请码",
+    "invite_tip": "每邀请 1 位朋友加入 LingoKey 学习，获得学习积分奖励。",
+    "invite_balance": "邀请奖励余额",
+    "total_invite_count": "总邀请人数",
+    "total_paid_count": "已订阅人数",
+    "total_award_amount": "总奖励积分",
+    "update_invite_code": "设置邀请码",
+    "update_invite_code_tip": "输入你的自定义邀请码",
+    "update_invite_button": "保存",
+    "no_orders": "你需要先订阅 LingoKey 才能邀请朋友",
+    "no_affiliates": "你暂无邀请朋友的权限，请联系我们申请开通。",
+    "table": {
+      "invite_time": "邀请时间",
+      "invite_user": "邀请用户",
+      "status": "状态",
+      "reward_percent": "奖励比例",
+      "reward_amount": "奖励金额",
+      "pending": "已注册，未支付",
+      "completed": "已支付"
+    }
+  },
+  "feedback": {
+    "title": "学习反馈",
+    "description": "分享您的学习体验，帮助我们改进AI语言学习功能。",
+    "submit": "提交",
+    "loading": "提交中...",
+    "contact_tip": "其他联系方式",
+    "rating_tip": "您对 LingoKey 的AI语言学习体验如何？",
+    "placeholder": "分享您的学习体验和建议..."
+  }
+}

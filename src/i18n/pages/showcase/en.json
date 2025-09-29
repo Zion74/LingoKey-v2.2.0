@@ -1,0 +1,90 @@
+{
+  "showcase": {
+    "name": "showcase",
+    "title": "LingoKey AI Functions in Action",
+    "description": "See how our three core AI functions help users build language confidence.",
+    "items": [
+      {
+        "title": "The Natural Rephraser",
+        "description": "Transform awkward expressions into natural, native-like language instantly",
+        "url": "#rephraser",
+        "target": "_self",
+        "image": {
+          "src": "https://trae-api-us.mchost.guru/api/ide/v1/text_to_image?prompt=modern%20AI%20interface%20showing%20text%20transformation%20from%20awkward%20to%20natural%20language%2C%20clean%20UI%20design%2C%20blue%20and%20white%20color%20scheme&image_size=landscape_4_3"
+        }
+      },
+      {
+        "title": "The Native Explainer",
+        "description": "Get clear explanations in your target language, no translation needed",
+        "url": "#explainer",
+        "target": "_self",
+        "image": {
+          "src": "https://trae-api-us.mchost.guru/api/ide/v1/text_to_image?prompt=AI%20explanation%20interface%20with%20highlighted%20text%20and%20contextual%20explanations%2C%20educational%20design%2C%20green%20accent%20colors&image_size=landscape_4_3"
+        }
+      },
+      {
+        "title": "The Expression Learner",
+        "description": "Master authentic expressions through interactive practice and real scenarios",
+        "url": "#learner",
+        "target": "_self",
+        "image": {
+          "src": "https://trae-api-us.mchost.guru/api/ide/v1/text_to_image?prompt=interactive%20language%20learning%20interface%20with%20conversation%20bubbles%20and%20practice%20scenarios%2C%20purple%20gradient%20design&image_size=landscape_4_3"
+        }
+      },
+      {
+        "title": "Business Communication",
+        "description": "Perfect your professional emails and presentations with confidence",
+        "url": "#business",
+        "target": "_self",
+        "image": {
+          "src": "https://trae-api-us.mchost.guru/api/ide/v1/text_to_image?prompt=professional%20business%20email%20interface%20with%20AI%20suggestions%2C%20corporate%20design%2C%20navy%20blue%20theme&image_size=landscape_4_3"
+        }
+      },
+      {
+        "title": "Academic Writing",
+        "description": "Enhance your essays and research papers with academic-level language",
+        "url": "#academic",
+        "target": "_self",
+        "image": {
+          "src": "https://trae-api-us.mchost.guru/api/ide/v1/text_to_image?prompt=academic%20writing%20interface%20with%20research%20papers%20and%20citation%20tools%2C%20scholarly%20design%2C%20burgundy%20accents&image_size=landscape_4_3"
+        }
+      },
+      {
+        "title": "Social Media Confidence",
+        "description": "Express yourself naturally in social conversations and posts",
+        "url": "#social",
+        "target": "_self",
+        "image": {
+          "src": "https://trae-api-us.mchost.guru/api/ide/v1/text_to_image?prompt=social%20media%20interface%20with%20chat%20bubbles%20and%20emoji%20reactions%2C%20vibrant%20colors%2C%20modern%20social%20design&image_size=landscape_4_3"
+        }
+      },
+      {
+        "title": "Travel & Daily Life",
+        "description": "Navigate everyday situations with natural, contextual language",
+        "url": "#travel",
+        "target": "_self",
+        "image": {
+          "src": "https://trae-api-us.mchost.guru/api/ide/v1/text_to_image?prompt=travel%20conversation%20interface%20with%20location%20pins%20and%20cultural%20context%2C%20warm%20orange%20theme&image_size=landscape_4_3"
+        }
+      },
+      {
+        "title": "Creative Writing",
+        "description": "Unlock your creative potential with expressive, artistic language",
+        "url": "#creative",
+        "target": "_self",
+        "image": {
+          "src": "https://trae-api-us.mchost.guru/api/ide/v1/text_to_image?prompt=creative%20writing%20interface%20with%20artistic%20elements%20and%20inspiration%20tools%2C%20colorful%20gradient%20design&image_size=landscape_4_3"
+        }
+      },
+      {
+        "title": "Interview Preparation",
+        "description": "Build confidence for job interviews with professional language practice",
+        "url": "#interview",
+        "target": "_self",
+        "image": {
+          "src": "https://trae-api-us.mchost.guru/api/ide/v1/text_to_image?prompt=professional%20interview%20preparation%20interface%20with%20practice%20questions%20and%20feedback%2C%20confident%20blue%20design&image_size=landscape_4_3"
+        }
+      }
+    ]
+  }
+}

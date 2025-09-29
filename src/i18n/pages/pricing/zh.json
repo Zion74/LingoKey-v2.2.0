@@ -1,0 +1,326 @@
+{
+  "pricing": {
+    "name": "pricing",
+    "label": "定价",
+    "title": "定价",
+    "description": "选择适合您的 LingoKey AI 语言学习套餐，开启自信表达之旅。",
+    "groups": [
+      {
+        "name": "one-time",
+        "title": "一次性购买"
+      },
+      {
+        "name": "monthly",
+        "title": "月付",
+        "is_featured": true,
+        "label": "节省 15%"
+      },
+      {
+        "name": "yearly",
+        "title": "年付"
+      }
+    ],
+    "items": [
+      {
+        "title": "基础版",
+        "description": "开始您的 AI 语言学习之旅。",
+        "features_title": "包含功能",
+        "features": [
+          "500 次 AI 互动",
+          "智能 AI 润色器",
+          "母语释义引擎",
+          "地道表达学习系统",
+          "基础学习进度追踪",
+          "邮件客服支持",
+          "移动端和网页端访问"
+        ],
+        "interval": "one-time",
+        "amount": 2900,
+        "cn_amount": 19900,
+        "currency": "USD",
+        "price": "$29",
+        "original_price": "$39",
+        "unit": "一次性",
+        "is_featured": false,
+        "tip": "一次性购买，开启语言学习！",
+        "button": {
+          "title": "获取 LingoKey",
+          "url": "/#pricing",
+          "icon": "RiFlashlightFill"
+        },
+        "product_id": "basic",
+        "product_name": "LingoKey 基础版",
+        "credits": 500,
+        "valid_months": 1,
+        "group": "one-time"
+      },
+      {
+        "title": "专业版",
+        "description": "适合认真学习者的全面语言提升方案。",
+        "label": "热门",
+        "features_title": "包含基础版所有功能，另加",
+        "features": [
+          "2000 次 AI 互动",
+          "个性化学习路径",
+          "高级语法分析",
+          "语音练习与反馈",
+          "详细学习分析报告",
+          "优先客服支持",
+          "离线学习模式",
+          "学习社区访问权限"
+        ],
+        "interval": "one-time",
+        "amount": 7900,
+        "cn_amount": 55900,
+        "currency": "USD",
+        "price": "$79",
+        "original_price": "$99",
+        "unit": "一次性",
+        "is_featured": true,
+        "tip": "一次性购买，全面提升语言能力！",
+        "button": {
+          "title": "获取 LingoKey",
+          "url": "/#pricing",
+          "icon": "RiFlashlightFill"
+        },
+        "product_id": "pro",
+        "product_name": "LingoKey 专业版",
+        "credits": 2000,
+        "valid_months": 3,
+        "group": "one-time"
+      },
+      {
+        "title": "企业版",
+        "description": "为团队和组织提供的全面语言培训解决方案。",
+        "features_title": "包含专业版所有功能，另加",
+        "features": [
+          "无限次 AI 互动",
+          "团队管理仪表板",
+          "自定义学习模块",
+          "高级分析与报告",
+          "API 集成访问",
+          "专属客户经理",
+          "24/7 优先支持",
+          "白标定制选项"
+        ],
+        "interval": "one-time",
+        "amount": 19900,
+        "cn_amount": 139900,
+        "currency": "USD",
+        "price": "$199",
+        "original_price": "$299",
+        "unit": "一次性",
+        "is_featured": false,
+        "tip": "一次性购买，团队语言培训首选！",
+        "button": {
+          "title": "获取 LingoKey",
+          "url": "/#pricing",
+          "icon": "RiFlashlightFill"
+        },
+        "product_id": "enterprise",
+        "product_name": "LingoKey 企业版",
+        "credits": 999999,
+        "valid_months": 12,
+        "group": "one-time"
+      },
+      {
+        "title": "基础版",
+        "description": "开始您的 AI 语言学习之旅。",
+        "features_title": "包含功能",
+        "features": [
+          "500 次 AI 互动/月",
+          "智能 AI 润色器",
+          "母语释义引擎",
+          "地道表达学习系统",
+          "基础学习进度追踪",
+          "邮件客服支持",
+          "移动端和网页端访问"
+        ],
+        "interval": "month",
+        "amount": 999,
+        "currency": "USD",
+        "price": "$9.99",
+        "original_price": "$12.99",
+        "unit": "/ 月",
+        "is_featured": false,
+        "tip": "月付灵活，随时开始学习！",
+        "button": {
+          "title": "获取 LingoKey",
+          "url": "/#pricing",
+          "icon": "RiFlashlightFill"
+        },
+        "product_id": "basic-monthly",
+        "product_name": "LingoKey 基础版月付",
+        "credits": 500,
+        "valid_months": 1,
+        "group": "monthly"
+      },
+      {
+        "title": "专业版",
+        "description": "适合认真学习者的全面语言提升方案。",
+        "label": "热门",
+        "features_title": "包含基础版所有功能，另加",
+        "features": [
+          "2000 次 AI 互动/月",
+          "个性化学习路径",
+          "高级语法分析",
+          "语音练习与反馈",
+          "详细学习分析报告",
+          "优先客服支持",
+          "离线学习模式",
+          "学习社区访问权限"
+        ],
+        "interval": "month",
+        "amount": 2999,
+        "currency": "USD",
+        "price": "$29.99",
+        "original_price": "$39.99",
+        "unit": "/ 月",
+        "is_featured": true,
+        "tip": "月付灵活，全面提升语言能力！",
+        "button": {
+          "title": "获取 LingoKey",
+          "url": "/#pricing",
+          "icon": "RiFlashlightFill"
+        },
+        "product_id": "pro-monthly",
+        "product_name": "LingoKey 专业版月付",
+        "credits": 2000,
+        "valid_months": 1,
+        "group": "monthly"
+      },
+      {
+        "title": "企业版",
+        "description": "为团队和组织提供的全面语言培训解决方案。",
+        "features_title": "包含专业版所有功能，另加",
+        "features": [
+          "无限次 AI 互动/月",
+          "团队管理仪表板",
+          "自定义学习模块",
+          "高级分析与报告",
+          "API 集成访问",
+          "专属客户经理",
+          "24/7 优先支持",
+          "白标定制选项"
+        ],
+        "interval": "month",
+        "amount": 9999,
+        "currency": "USD",
+        "price": "$99.99",
+        "original_price": "$129.99",
+        "unit": "/ 月",
+        "is_featured": false,
+        "tip": "月付灵活，团队语言培训首选！",
+        "button": {
+          "title": "获取 LingoKey",
+          "url": "/#pricing",
+          "icon": "RiFlashlightFill"
+        },
+        "product_id": "enterprise-monthly",
+        "product_name": "LingoKey 企业版月付",
+        "credits": 999999,
+        "valid_months": 1,
+        "group": "monthly"
+      },
+      {
+        "title": "基础版",
+        "description": "开始您的 AI 语言学习之旅。",
+        "features_title": "包含功能",
+        "features": [
+          "500 次 AI 互动/月",
+          "智能 AI 润色器",
+          "母语释义引擎",
+          "地道表达学习系统",
+          "基础学习进度追踪",
+          "邮件客服支持",
+          "移动端和网页端访问"
+        ],
+        "interval": "year",
+        "amount": 7992,
+        "currency": "USD",
+        "price": "$6.66",
+        "original_price": "$9.99",
+        "unit": "/ 月",
+        "is_featured": false,
+        "tip": "年付省33%，长期学习更划算！",
+        "button": {
+          "title": "获取 LingoKey",
+          "url": "/#pricing",
+          "icon": "RiFlashlightFill"
+        },
+        "product_id": "basic-yearly",
+        "product_name": "LingoKey 基础版年付",
+        "credits": 6000,
+        "valid_months": 12,
+        "group": "yearly"
+      },
+      {
+        "title": "专业版",
+        "description": "适合认真学习者的全面语言提升方案。",
+        "label": "热门",
+        "features_title": "包含基础版所有功能，另加",
+        "features": [
+          "2000 次 AI 互动/月",
+          "个性化学习路径",
+          "高级语法分析",
+          "语音练习与反馈",
+          "详细学习分析报告",
+          "优先客服支持",
+          "离线学习模式",
+          "学习社区访问权限"
+        ],
+        "interval": "year",
+        "amount": 23988,
+        "currency": "USD",
+        "price": "$19.99",
+        "original_price": "$29.99",
+        "unit": "/ 月",
+        "is_featured": true,
+        "tip": "年付省33%，全面提升语言能力！",
+        "button": {
+          "title": "获取 LingoKey",
+          "url": "/#pricing",
+          "icon": "RiFlashlightFill"
+        },
+        "product_id": "pro-yearly",
+        "product_name": "LingoKey 专业版年付",
+        "credits": 24000,
+        "valid_months": 12,
+        "group": "yearly"
+      },
+      {
+        "title": "企业版",
+        "description": "为团队和企业提供的完整语言学习解决方案。",
+        "features_title": "包含专业版所有功能，另加",
+        "features": [
+          "无限次 AI 互动/月",
+          "团队管理仪表板",
+          "自定义学习模块",
+          "高级数据分析",
+          "API 集成接口",
+          "专属客户经理",
+          "7x24 优先技术支持",
+          "白标定制选项"
+        ],
+        "interval": "year",
+        "amount": 59988,
+        "currency": "USD",
+        "price": "$49.99",
+        "original_price": "$79.99",
+        "unit": "/ 月",
+        "is_featured": false,
+        "tip": "年付省37%，企业级语言学习方案！",
+        "button": {
+          "title": "获取 LingoKey",
+          "url": "/#pricing",
+          "icon": "RiFlashlightFill"
+        },
+        "product_id": "enterprise-yearly",
+        "product_name": "LingoKey 企业版年付",
+        "credits": -1,
+        "valid_months": 12,
+        "group": "yearly"
+      }
+    ]
+  }
+}

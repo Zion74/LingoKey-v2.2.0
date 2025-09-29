@@ -1,0 +1,90 @@
+{
+  "showcase": {
+    "name": "showcase",
+    "title": "LingoKey AI 功能实战展示",
+    "description": "看看我们的三大核心AI功能如何帮助用户建立语言自信。",
+    "items": [
+      {
+        "title": "智能润色器",
+        "description": "瞬间将生硬表达转化为自然、地道的母语级语言",
+        "url": "#rephraser",
+        "target": "_self",
+        "image": {
+          "src": "https://trae-api-us.mchost.guru/api/ide/v1/text_to_image?prompt=modern%20AI%20interface%20showing%20text%20transformation%20from%20awkward%20to%20natural%20language%2C%20clean%20UI%20design%2C%20blue%20and%20white%20color%20scheme&image_size=landscape_4_3"
+        }
+      },
+      {
+        "title": "母语释义引擎",
+        "description": "用目标语言获得清晰解释，无需翻译思维",
+        "url": "#explainer",
+        "target": "_self",
+        "image": {
+          "src": "https://trae-api-us.mchost.guru/api/ide/v1/text_to_image?prompt=AI%20explanation%20interface%20with%20highlighted%20text%20and%20contextual%20explanations%2C%20educational%20design%2C%20green%20accent%20colors&image_size=landscape_4_3"
+        }
+      },
+      {
+        "title": "地道表达学习系统",
+        "description": "通过互动练习和真实场景掌握地道表达",
+        "url": "#learner",
+        "target": "_self",
+        "image": {
+          "src": "https://trae-api-us.mchost.guru/api/ide/v1/text_to_image?prompt=interactive%20language%20learning%20interface%20with%20conversation%20bubbles%20and%20practice%20scenarios%2C%20purple%20gradient%20design&image_size=landscape_4_3"
+        }
+      },
+      {
+        "title": "商务沟通",
+        "description": "自信完善您的专业邮件和演示文稿",
+        "url": "#business",
+        "target": "_self",
+        "image": {
+          "src": "https://trae-api-us.mchost.guru/api/ide/v1/text_to_image?prompt=professional%20business%20email%20interface%20with%20AI%20suggestions%2C%20corporate%20design%2C%20navy%20blue%20theme&image_size=landscape_4_3"
+        }
+      },
+      {
+        "title": "学术写作",
+        "description": "用学术级语言提升您的论文和研究报告",
+        "url": "#academic",
+        "target": "_self",
+        "image": {
+          "src": "https://trae-api-us.mchost.guru/api/ide/v1/text_to_image?prompt=academic%20writing%20interface%20with%20research%20papers%20and%20citation%20tools%2C%20scholarly%20design%2C%20burgundy%20accents&image_size=landscape_4_3"
+        }
+      },
+      {
+        "title": "社交媒体自信表达",
+        "description": "在社交对话和发帖中自然表达自我",
+        "url": "#social",
+        "target": "_self",
+        "image": {
+          "src": "https://trae-api-us.mchost.guru/api/ide/v1/text_to_image?prompt=social%20media%20interface%20with%20chat%20bubbles%20and%20emoji%20reactions%2C%20vibrant%20colors%2C%20modern%20social%20design&image_size=landscape_4_3"
+        }
+      },
+      {
+        "title": "旅行与日常生活",
+        "description": "用自然、贴合语境的语言应对日常情况",
+        "url": "#travel",
+        "target": "_self",
+        "image": {
+          "src": "https://trae-api-us.mchost.guru/api/ide/v1/text_to_image?prompt=travel%20conversation%20interface%20with%20location%20pins%20and%20cultural%20context%2C%20warm%20orange%20theme&image_size=landscape_4_3"
+        }
+      },
+      {
+        "title": "创意写作",
+        "description": "用富有表现力的艺术语言释放您的创作潜能",
+        "url": "#creative",
+        "target": "_self",
+        "image": {
+          "src": "https://trae-api-us.mchost.guru/api/ide/v1/text_to_image?prompt=creative%20writing%20interface%20with%20artistic%20elements%20and%20inspiration%20tools%2C%20colorful%20gradient%20design&image_size=landscape_4_3"
+        }
+      },
+      {
+        "title": "面试准备",
+        "description": "通过专业语言练习为求职面试建立自信",
+        "url": "#interview",
+        "target": "_self",
+        "image": {
+          "src": "https://trae-api-us.mchost.guru/api/ide/v1/text_to_image?prompt=professional%20interview%20preparation%20interface%20with%20practice%20questions%20and%20feedback%2C%20confident%20blue%20design&image_size=landscape_4_3"
+        }
+      }
+    ]
+  }
+}

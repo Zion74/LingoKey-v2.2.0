@@ -1,0 +1,541 @@
+{
+  "template": "lingokey-template-one",
+  "theme": "light",
+  "header": {
+    "brand": {
+      "title": "LingoKey",
+      "logo": {
+        "src": "/logo.png",
+        "alt": "LingoKey"
+      },
+      "url": "/"
+    },
+    "nav": {
+      "items": [
+        {
+          "title": "AI 功能",
+          "url": "/#ai-functions",
+          "icon": "RiSparkling2Line"
+        },
+        {
+          "title": "功能特点",
+          "url": "/#feature",
+          "icon": "RiLightbulbLine"
+        },
+        {
+          "title": "定价",
+          "url": "/pricing",
+          "icon": "RiMoneyDollarCircleLine"
+        },
+        {
+          "title": "案例展示",
+          "url": "/showcase",
+          "icon": "RiApps2Line"
+        }
+      ]
+    },
+    "buttons": [
+      {
+        "title": "开始学习",
+        "url": "/pricing",
+        "target": "_self",
+        "variant": "link",
+        "icon": "RiArrowRightUpLine"
+      }
+    ],
+    "show_sign": true,
+    "show_theme": true,
+    "show_locale": true
+  },
+  "hero": {
+    "title": "从犹豫不决到流利表达，自信沟通",
+    "highlight_text": "自信沟通",
+    "description": "LingoKey 是您的 AI 语言学习伙伴。<br/>通过智能润色、母语释义和表达学习，告别翻译腔，建立真正的语言自信。",
+    "announcement": {
+      "label": "🚀",
+      "title": "你的AIliu'li",
+      "url": "/#ai-functions"
+    },
+    "tip": "💡 即时反馈，母语级表达",
+    "buttons": [
+      {
+        "title": "开始学习",
+        "icon": "RiFlashlightFill",
+        "url": "/pricing",
+        "target": "_self",
+        "variant": "default"
+      },
+      {
+        "title": "体验 AI 功能",
+        "icon": "RiRobot2Line",
+        "url": "/#ai-functions",
+        "target": "_self",
+        "variant": "outline"
+      }
+    ],
+    "show_happy_users": true,
+    "show_badge": false
+  },
+  "ai_functions": {
+    "title": "AI智能语言学习工具",
+    "subtitle": "革新您的语言学习体验",
+    "description": "从我们的智能工具套件中选择，帮助您掌握自然表达、理解复杂概念并练习实际应用。",
+    "target_language": "目标语言",
+    "languages": [
+      {
+        "value": "chinese",
+        "label": "中文"
+      },
+      {
+        "value": "english",
+        "label": "English"
+      }
+    ],
+    "functions": [
+      {
+        "value": "rephraser",
+        "label": "智能润色"
+      },
+      {
+        "value": "explainer",
+        "label": "母语释义"
+      },
+      {
+        "value": "learner",
+        "label": "表达学习"
+      }
+    ],
+    "rephraser": {
+      "placeholder": "输入需要润色的文本...",
+      "examples": {
+        "chinese": {
+          "input": "我觉得这个想法很好，但是可能需要更多的时间来实现。",
+          "output": "I believe this idea has great potential, though it may require additional time for implementation."
+        },
+        "english": {
+          "input": "I think this is a good idea but it might take more time to do.",
+          "output": "I believe this concept has merit, though it may require additional time for implementation."
+        }
+      }
+    },
+    "explainer": {
+      "placeholder": "输入需要解释的文本...",
+      "examples": {
+        "chinese": {
+          "input": "break the ice",
+          "output": "打破僵局；缓解紧张气氛\n\n这个短语通常用于描述在社交场合中开始对话或让人们感到更轻松的行为。"
+        },
+        "english": {
+          "input": "画蛇添足",
+          "output": "To draw legs on a snake; to ruin something by adding unnecessary details\n\nThis idiom means to spoil something by doing more than necessary."
+        }
+      }
+    },
+    "learner": {
+      "placeholder": "输入要学习的表达...",
+      "examples": {
+        "chinese": {
+          "input": "piece of cake",
+          "output": "含义：非常容易的事情\n用法：This exam was a piece of cake.\n练习：用这个短语描述一件你觉得很容易的事情。"
+        },
+        "english": {
+          "input": "一石二鸟",
+          "output": "Meaning: To kill two birds with one stone\nUsage: By studying abroad, she killed two birds with one stone - learning the language and getting a degree.\nPractice: Use this expression to describe an efficient solution."
+        }
+      }
+    }
+  },
+  "branding": {
+    "title": "AI 技术驱动",
+    "description": "LingoKey 采用先进的 AI 技术，为您提供智能化的语言学习体验。",
+    "items": [
+      "OpenAI GPT",
+      "自然语言处理",
+      "机器学习",
+      "实时处理",
+      "自适应学习",
+      "多语言支持"
+    ]
+  },
+  "introduce": {
+    "name": "introduce",
+    "title": "什么是 LingoKey",
+    "label": "介绍",
+    "description": "LingoKey 是您的 AI 驱动语言学习伙伴。我们通过三大核心功能帮助您建立真正的语言自信：智能润色让您的表达更地道，母语释义帮您沉浸式学习，表达学习让您掌握真实对话的艺术。",
+    "image": {
+      "src": "/imgs/features/1.png"
+    },
+    "items": [
+      {
+        "title": "智能 AI 润色",
+        "description": "告别翻译腔，AI 为您优化表达，并解释每个修改的原因。",
+        "icon": "RiEdit2Line"
+      },
+      {
+        "title": "母语释义引擎",
+        "description": "用目标语言解释复杂概念，让您在沉浸式环境中学习。",
+        "icon": "RiTranslate2"
+      },
+      {
+        "title": "表达学习系统",
+        "description": "从真实场景学习地道表达，通过互动练习巩固记忆。",
+        "icon": "RiSpeakLine"
+      }
+    ]
+  },
+  "benefit": {
+    "name": "benefit",
+    "title": "为什么选择 LingoKey",
+    "label": "优势",
+    "description": "LingoKey 为您建立真实的语言自信，让您从犹豫不决到流利表达。",
+    "items": [
+      {
+        "title": "沉浸式学习法",
+        "description": "所有解释和练习都围绕目标语言展开，让您像母语者一样思考。",
+        "icon": "RiGlobalLine",
+        "image": {
+          "src": "/imgs/features/2.png"
+        }
+      },
+      {
+        "title": "即时可靠反馈",
+        "description": "AI 伙伴 7x24 小时在线，随时提供母语级的可靠反馈。",
+        "icon": "RiFlashlightLine",
+        "image": {
+          "src": "/imgs/features/3.png"
+        }
+      },
+      {
+        "title": "从知道到会用",
+        "description": "专注实用性，通过场景化学习确保每个知识点都能自信应用。",
+        "icon": "RiLightbulbLine",
+        "image": {
+          "src": "/imgs/features/4.png"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "name": "usage",
+    "title": "LingoKey 如何工作",
+    "description": "四个简单步骤，让您从犹豫不决到自信表达。",
+    "image": {
+      "src": "/imgs/features/1.png"
+    },
+    "image_position": "left",
+    "text_align": "center",
+    "items": [
+      {
+        "title": "输入您的文本",
+        "description": "粘贴您想要改进的句子或段落，无论是邮件、消息还是文档。",
+        "image": {
+          "src": "/imgs/features/5.png"
+        }
+      },
+      {
+        "title": "AI 智能分析",
+        "description": "我们的 AI 分析您的表达，识别可以改进的地方和学习机会。",
+        "image": {
+          "src": "/imgs/features/6.png"
+        }
+      },
+      {
+        "title": "获得即时反馈",
+        "description": "收到母语级的润色建议、详细解释和地道表达推荐。",
+        "image": {
+          "src": "/imgs/features/7.png"
+        }
+      },
+      {
+        "title": "学习并应用",
+        "description": "理解改进原因，练习新表达，在真实场景中自信使用。",
+        "image": {
+          "src": "/imgs/features/8.png"
+        }
+      }
+    ]
+  },
+  "feature": {
+    "name": "feature",
+    "title": "LingoKey 的核心功能",
+    "label": "功能",
+    "description": "LingoKey 提供全面的 AI 语言学习功能，帮助您建立真正的语言自信。",
+    "items": [
+      {
+        "title": "智能 AI 润色",
+        "description": "告别翻译腔，AI 为您优化表达，并详细解释每个修改的原因。",
+        "icon": "RiEdit2Line"
+      },
+      {
+        "title": "母语释义引擎",
+        "description": "用目标语言解释复杂概念，让您在沉浸式环境中自然学习。",
+        "icon": "RiTranslate2"
+      },
+      {
+        "title": "表达学习系统",
+        "description": "从真实场景学习地道表达，通过互动练习巩固记忆。",
+        "icon": "RiSpeakLine"
+      },
+      {
+        "title": "实时反馈",
+        "description": "即时获得母语级的反馈和建议，随时随地提升语言能力。",
+        "icon": "RiFlashlightLine"
+      },
+      {
+        "title": "自信建立",
+        "description": "通过渐进式学习和实践，帮您建立真正的语言表达自信。",
+        "icon": "RiTrophyLine"
+      },
+      {
+        "title": "多语言支持",
+        "description": "支持多种语言学习，满足不同用户的语言学习需求。",
+        "icon": "RiGlobalLine"
+      }
+    ]
+  },
+  "stats": {
+    "name": "stats",
+    "title": "大家都喜欢 LingoKey",
+    "label": "统计",
+    "description": "加入数千名语言学习者，他们已经通过 LingoKey 建立了真正的语言自信。",
+    "items": [
+      {
+        "title": "10000+",
+        "description": "活跃学习者",
+        "icon": "RiUserLine"
+      },
+      {
+        "title": "50000+",
+        "description": "文本已润色",
+        "icon": "RiEdit2Line"
+      },
+      {
+        "title": "95%",
+        "description": "用户满意度",
+        "icon": "RiThumbUpLine"
+      },
+      {
+        "title": "24/7",
+        "description": "AI 学习伙伴",
+        "icon": "RiRobot2Line"
+      }
+    ]
+  },
+  "testimonial": {
+    "name": "testimonial",
+    "title": "用户如何评价 LingoKey",
+    "description": "听听使用 LingoKey 提升语言能力的学习者怎么说。",
+    "icon": "GoThumbsup",
+    "items": [
+      {
+        "title": "李明",
+        "label": "商务经理",
+        "description": "LingoKey 彻底改变了我写英文邮件的方式。现在我不再担心表达不自然，AI 润色功能让我的邮件更加专业地道。",
+        "image": {
+          "src": "/imgs/users/1.png"
+        }
+      },
+      {
+        "title": "王小雨",
+        "label": "留学生",
+        "description": "母语释义功能太棒了！用英语解释英语概念，让我真正理解了很多以前模糊的表达。学习效率提升了很多。",
+        "image": {
+          "src": "/imgs/users/2.png"
+        }
+      },
+      {
+        "title": "张华",
+        "label": "软件工程师",
+        "description": "表达学习系统帮我掌握了很多地道的英语表达。现在和外国同事交流时更有自信了，不再担心用词不当。",
+        "image": {
+          "src": "/imgs/users/3.png"
+        }
+      },
+      {
+        "title": "陈小美",
+        "label": "市场专员",
+        "description": "LingoKey 的即时反馈功能让我在写作时更有信心。每次修改都有详细解释，让我真正理解了为什么要这样表达。",
+        "image": {
+          "src": "/imgs/users/4.png"
+        }
+      },
+      {
+        "title": "刘强",
+        "label": "研究生",
+        "description": "准备论文时，LingoKey 帮我润色了很多学术表达。现在我的英文写作水平有了质的提升，导师都夸奖我进步很大。",
+        "image": {
+          "src": "/imgs/users/5.png"
+        }
+      },
+      {
+        "title": "赵丽娜",
+        "label": "外贸专员",
+        "description": "工作中经常需要和外国客户沟通，LingoKey 让我的英语表达更加自然流畅。客户反馈说我的英语很地道！",
+        "image": {
+          "src": "/imgs/users/6.png"
+        }
+      }
+    ]
+  },
+  "faq": {
+    "name": "faq",
+    "title": "常见问题",
+    "description": "一切您需要知道的关于 LingoKey 的问题。",
+    "items": [
+      {
+        "title": "LingoKey 究竟是什么，它是如何工作的？",
+        "description": "LingoKey 是您的 AI 驱动语言学习伙伴。我们通过智能润色、母语释义和表达学习三大功能，帮助您建立真正的语言自信，告别翻译腔。"
+      },
+      {
+        "title": "LingoKey 适合什么水平的学习者？",
+        "description": "LingoKey 适合各个水平的语言学习者。无论您是初学者还是高级学习者，我们的 AI 都会根据您的水平提供个性化的反馈和建议。"
+      },
+      {
+        "title": "LingoKey 支持哪些语言？",
+        "description": "目前 LingoKey 主要支持英语学习，未来我们将扩展到更多语言。我们的 AI 可以帮助中文母语者更好地学习和使用英语。"
+      },
+      {
+        "title": "如何使用 LingoKey 提升语言能力？",
+        "description": "很简单！输入您想改进的文本，我们的 AI 会提供润色建议、详细解释和地道表达推荐。通过持续练习，您会逐渐建立语言自信。"
+      },
+      {
+        "title": "LingoKey 的 AI 反馈可靠吗？",
+        "description": "是的！我们的 AI 基于先进的自然语言处理技术，能够提供母语级的准确反馈。我们持续优化算法，确保建议的质量和实用性。"
+      },
+      {
+        "title": "我可以随时使用 LingoKey 吗？",
+        "description": "当然可以！LingoKey 的 AI 学习伙伴 24/7 在线，随时为您提供即时反馈和学习支持。无论何时何地，都能帮助您提升语言能力。"
+      }
+    ]
+  },
+  "cta": {
+    "name": "cta",
+    "title": "准备好建立您的语言自信了吗？",
+    "description": "加入数千名语言学习者，使用 LingoKey 告别翻译腔，建立真正的语言表达自信。",
+    "buttons": [
+      {
+        "title": "开始学习之旅",
+        "url": "/pricing",
+        "target": "_self",
+        "variant": "default",
+        "icon": "RiRocketLine"
+      }
+    ]
+  },
+  "footer": {
+    "name": "footer",
+    "brand": {
+      "title": "LingoKey",
+      "description": "从犹豫不决到流利表达，自信沟通。",
+      "logo": {
+        "src": "/logo.png",
+        "alt": "LingoKey"
+      },
+      "url": "/"
+    },
+    "copyright": "© 2025 • LingoKey 保留所有权利。",
+    "nav": {
+      "items": [
+        {
+          "title": "产品",
+          "children": [
+            {
+              "title": "AI 功能",
+              "url": "/#ai-functions",
+              "target": "_self"
+            },
+            {
+              "title": "功能特点",
+              "url": "/#feature",
+              "target": "_self"
+            },
+            {
+              "title": "定价",
+              "url": "/pricing",
+              "target": "_self"
+            },
+            {
+              "title": "案例展示",
+              "url": "/showcase",
+              "target": "_self"
+            }
+          ]
+        },
+        {
+          "title": "学习资源",
+          "children": [
+            {
+              "title": "学习指南",
+              "url": "/guide",
+              "target": "_self"
+            },
+            {
+              "title": "语言博客",
+              "url": "/blog",
+              "target": "_self"
+            },
+            {
+              "title": "学习社区",
+              "url": "/community",
+              "target": "_self"
+            }
+          ]
+        },
+        {
+          "title": "公司",
+          "children": [
+            {
+              "title": "关于我们",
+              "url": "/about",
+              "target": "_self"
+            },
+            {
+              "title": "联系我们",
+              "url": "/contact",
+              "target": "_self"
+            },
+            {
+              "title": "加入我们",
+              "url": "/careers",
+              "target": "_self"
+            }
+          ]
+        }
+      ]
+    },
+    "social": {
+      "items": [
+        {
+          "title": "微博",
+          "icon": "RiWeiboLine",
+          "url": "https://weibo.com/lingokey",
+          "target": "_blank"
+        },
+        {
+          "title": "微信",
+          "icon": "RiWechatLine",
+          "url": "#",
+          "target": "_self"
+        },
+        {
+          "title": "QQ群",
+          "icon": "RiQqLine",
+          "url": "#",
+          "target": "_self"
+        }
+      ]
+    },
+    "agreement": {
+      "items": [
+        {
+          "title": "隐私政策",
+          "url": "/privacy-policy"
+        },
+        {
+          "title": "服务条款",
+          "url": "/terms-of-service"
+        }
+      ]
+    }
+  }
+}

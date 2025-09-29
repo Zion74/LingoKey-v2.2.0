@@ -1,0 +1,155 @@
+{
+  "metadata": {
+    "title": "LingoKey - Go From Hesitant to Fluent, Chat with Confidence",
+    "description": "LingoKey is an AI-powered language learning platform that creates an immersive AI environment for building authentic English and Chinese expression skills with native-level feedback. Master real conversations through our intelligent rephraser, native explainer, and expression learner.",
+    "keywords": "LingoKey, AI Language Learning, Immersive AI Environment, Native-level Feedback, Rephraser, Native Explainer, Expression Learner, Build Real Confidence, Authentic Expression"
+  },
+  "user": {
+    "sign_in": "Sign In",
+    "sign_out": "Sign Out",
+    "credits": "Credits",
+    "api_keys": "API Keys",
+    "my_orders": "My Orders",
+    "user_center": "User Center",
+    "admin_system": "Admin System",
+    "dashboard": "Dashboard",
+    "learning_progress": "Learning Progress"
+  },
+  "sign_modal": {
+    "sign_in_title": "Sign In",
+    "sign_in_description": "Sign in to your account",
+    "sign_up_title": "Sign Up",
+    "sign_up_description": "Create an account",
+    "email_title": "Email",
+    "email_placeholder": "Input your email here",
+    "password_title": "Password",
+    "password_placeholder": "Input your password here",
+    "forgot_password": "Forgot password?",
+    "or": "Or",
+    "continue": "Continue",
+    "no_account": "Don't have an account?",
+    "email_sign_in": "Sign in with Email",
+    "google_sign_in": "Sign in with Google",
+    "github_sign_in": "Sign in with GitHub",
+    "close_title": "Close",
+    "cancel_title": "Cancel"
+  },
+  "my_orders": {
+    "title": "My Orders",
+    "description": "Orders paid with LingoKey.",
+    "no_orders": "No orders found",
+    "tip": "Start your AI-powered language learning journey",
+    "activate_order": "Activate Order",
+    "actived": "Activated",
+    "join_discord": "Join Community",
+    "read_docs": "Read Learning Guide",
+    "table": {
+      "order_no": "Order No",
+      "email": "Email",
+      "product_name": "Product Name",
+      "amount": "Amount",
+      "paid_at": "Paid At",
+      "github_username": "GitHub Username",
+      "status": "Status",
+      "manage_billing": "Manage Billing",
+      "interval": "Interval",
+      "interval_month": "Monthly",
+      "interval_year": "Annually",
+      "interval_one_time": "One-Time"
+    }
+  },
+  "my_credits": {
+    "title": "My Learning Credits",
+    "left_tip": "Remaining credits: {left_credits}",
+    "no_credits": "No credit records found",
+    "recharge": "Add Credits",
+    "table": {
+      "trans_no": "Trans No",
+      "trans_type": "Trans Type",
+      "credits": "Credits",
+      "updated_at": "Updated At",
+      "status": "Status",
+      "expired_at": "Expired At",
+      "created_at": "Created At"
+    }
+  },
+  "api_keys": {
+    "title": "API Keys",
+    "tip": "Keep your API key secure to protect your account",
+    "no_api_keys": "No API Keys found",
+    "create_api_key": "Create New API Key",
+    "table": {
+      "name": "Name",
+      "key": "Key",
+      "created_at": "Created At"
+    },
+    "form": {
+      "name": "Name",
+      "name_placeholder": "API Key Name",
+      "submit": "Submit"
+    }
+  },
+  "blog": {
+    "title": "Learning Hub",
+    "description": "Language learning tips, AI insights, and updates about LingoKey",
+    "read_more_text": "Learn More"
+  },
+  "my_invites": {
+    "title": "Refer Friends",
+    "description": "Share LingoKey and earn rewards",
+    "no_invites": "No referral records found",
+    "my_invite_link": "My Referral Link",
+    "edit_invite_link": "Edit Referral Link",
+    "copy_invite_link": "Copy Referral Link",
+    "invite_code": "Referral Code",
+    "invite_tip": "Invite friends to join LingoKey and build confidence together!",
+    "invite_balance": "Referral Reward Balance",
+    "total_invite_count": "Total Referrals",
+    "total_paid_count": "Successful Referrals",
+    "total_award_amount": "Total Rewards Earned",
+    "update_invite_code": "Set Referral Code",
+    "update_invite_code_tip": "Create your custom referral code",
+    "update_invite_button": "Save",
+    "no_orders": "Start your learning journey first to unlock referral rewards",
+    "no_affiliates": "Referral program not available. Contact support for more information.",
+    "table": {
+      "invite_time": "Invite Time",
+      "invite_user": "Invite User",
+      "status": "Status",
+      "reward_percent": "Reward Percent",
+      "reward_amount": "Reward Amount",
+      "pending": "Pending",
+      "completed": "Completed"
+    }
+  },
+  "feedback": {
+    "title": "Share Your Experience",
+    "description": "Help us improve your AI-powered language learning journey. Your feedback builds a better LingoKey for everyone.",
+    "submit": "Submit Feedback",
+    "loading": "Sending...",
+    "contact_tip": "Other ways to reach us",
+    "rating_tip": "How confident do you feel with LingoKey?",
+    "placeholder": "Share your learning experience, suggestions, or any challenges you've faced..."
+  },
+  "features": {
+    "rephraser": {
+      "title": "AI Rephraser",
+      "description": "Transform your words into native-level expressions with intelligent suggestions"
+    },
+    "explainer": {
+      "title": "Native Explainer",
+      "description": "Understand the nuances behind every expression with AI-powered explanations"
+    },
+    "learner": {
+      "title": "Expression Learner",
+      "description": "Master authentic expressions through immersive AI conversations"
+    }
+  },
+  "hero": {
+    "title": "Go From Hesitant to Fluent",
+    "subtitle": "Chat with Confidence",
+    "description": "Master authentic English and Chinese expressions in an immersive AI environment. Build real confidence through native-level feedback and intelligent learning.",
+    "cta_primary": "Start Learning Now",
+    "cta_secondary": "See How It Works"
+  }
+}

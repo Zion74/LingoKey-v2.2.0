@@ -1,0 +1,326 @@
+{
+  "pricing": {
+    "name": "pricing",
+    "label": "Pricing",
+    "title": "Pricing",
+    "description": "Choose the perfect plan to boost your language confidence with LingoKey's AI-powered learning.",
+    "groups": [
+      {
+        "name": "one-time",
+        "title": "One-time Purchase"
+      },
+      {
+        "name": "monthly",
+        "title": "Monthly",
+        "is_featured": true,
+        "label": "save 15%"
+      },
+      {
+        "name": "yearly",
+        "title": "Annually"
+      }
+    ],
+    "items": [
+      {
+        "title": "Basic",
+        "description": "Perfect for casual learners starting their language journey.",
+        "features_title": "Includes",
+        "features": [
+          "1,000 AI interactions",
+          "The Natural Rephraser",
+          "The Native Explainer",
+          "The Expression Learner",
+          "Basic progress tracking",
+          "Email support",
+          "Mobile & web access"
+        ],
+        "interval": "one-time",
+        "amount": 2900,
+        "cn_amount": 19900,
+        "currency": "USD",
+        "price": "$29",
+        "original_price": "$49",
+        "unit": "one-time",
+        "is_featured": false,
+        "tip": "Perfect for trying out LingoKey!",
+        "button": {
+          "title": "Get LingoKey",
+          "url": "/#pricing",
+          "icon": "RiFlashlightFill"
+        },
+        "product_id": "basic",
+        "product_name": "LingoKey Basic Plan",
+        "credits": 1000,
+        "valid_months": 6,
+        "group": "one-time"
+      },
+      {
+        "title": "Pro",
+        "description": "Ideal for serious learners who want to master fluency.",
+        "label": "Popular",
+        "features_title": "Everything in Basic, plus",
+        "features": [
+          "5,000 AI interactions",
+          "Advanced conversation practice",
+          "Personalized learning paths",
+          "Detailed progress analytics",
+          "Priority support",
+          "Offline mode access",
+          "Custom vocabulary lists",
+          "Export learning history"
+        ],
+        "interval": "one-time",
+        "amount": 9900,
+        "cn_amount": 69900,
+        "currency": "USD",
+        "price": "$99",
+        "original_price": "$149",
+        "unit": "one-time",
+        "is_featured": true,
+        "tip": "Most popular choice for language learners!",
+        "button": {
+          "title": "Get LingoKey",
+          "url": "/#pricing",
+          "icon": "RiFlashlightFill"
+        },
+        "product_id": "pro",
+        "product_name": "LingoKey Pro Plan",
+        "credits": 5000,
+        "valid_months": 12,
+        "group": "one-time"
+      },
+      {
+        "title": "Enterprise",
+        "description": "For teams and organizations seeking comprehensive language training.",
+        "features_title": "Everything in Pro, plus",
+        "features": [
+          "Unlimited AI interactions",
+          "Team management dashboard",
+          "Custom learning modules",
+          "Advanced analytics & reporting",
+          "API access for integrations",
+          "Dedicated account manager",
+          "24/7 priority support",
+          "White-label options"
+        ],
+        "interval": "one-time",
+        "amount": 29900,
+        "cn_amount": 199900,
+        "currency": "USD",
+        "price": "$299",
+        "original_price": "$399",
+        "unit": "one-time",
+        "is_featured": false,
+        "tip": "Perfect for teams and organizations!",
+        "button": {
+          "title": "Get LingoKey",
+          "url": "/#pricing",
+          "icon": "RiFlashlightFill"
+        },
+        "product_id": "enterprise",
+        "product_name": "LingoKey Enterprise Plan",
+        "credits": 999999,
+        "valid_months": 12,
+        "group": "one-time"
+      },
+      {
+        "title": "Basic",
+        "description": "Perfect for casual learners starting their language journey.",
+        "features_title": "Includes",
+        "features": [
+          "500 AI interactions per month",
+          "The Natural Rephraser",
+          "The Native Explainer",
+          "The Expression Learner",
+          "Basic progress tracking",
+          "Email support",
+          "Mobile & web access"
+        ],
+        "interval": "month",
+        "amount": 999,
+        "currency": "USD",
+        "price": "$9.99",
+        "original_price": "$14.99",
+        "unit": "/ month",
+        "is_featured": false,
+        "tip": "Great for getting started with LingoKey!",
+        "button": {
+          "title": "Get LingoKey",
+          "url": "/#pricing",
+          "icon": "RiFlashlightFill"
+        },
+        "product_id": "basic-monthly",
+        "product_name": "LingoKey Basic Monthly",
+        "credits": 500,
+        "valid_months": 1,
+        "group": "monthly"
+      },
+      {
+        "title": "Pro",
+        "description": "Ideal for serious learners who want to master fluency.",
+        "label": "Popular",
+        "features_title": "Everything in Basic, plus",
+        "features": [
+          "2,000 AI interactions per month",
+          "Advanced conversation practice",
+          "Personalized learning paths",
+          "Detailed progress analytics",
+          "Priority support",
+          "Offline mode access",
+          "Custom vocabulary lists",
+          "Export learning history"
+        ],
+        "interval": "month",
+        "amount": 1999,
+        "currency": "USD",
+        "price": "$19.99",
+        "original_price": "$29.99",
+        "unit": "/ month",
+        "is_featured": true,
+        "tip": "Most popular choice for language learners!",
+        "button": {
+          "title": "Get LingoKey",
+          "url": "/#pricing",
+          "icon": "RiFlashlightFill"
+        },
+        "product_id": "pro-monthly",
+        "product_name": "LingoKey Pro Monthly",
+        "credits": 2000,
+        "valid_months": 1,
+        "group": "monthly"
+      },
+      {
+        "title": "Enterprise",
+        "description": "For teams and organizations seeking comprehensive language training.",
+        "features_title": "Everything in Pro, plus",
+        "features": [
+          "Unlimited AI interactions per month",
+          "Team management dashboard",
+          "Custom learning modules",
+          "Advanced analytics & reporting",
+          "API access for integrations",
+          "Dedicated account manager",
+          "24/7 priority support",
+          "White-label options"
+        ],
+        "interval": "month",
+        "amount": 9999,
+        "currency": "USD",
+        "price": "$99.99",
+        "original_price": "$149.99",
+        "unit": "/ month",
+        "is_featured": false,
+        "tip": "Perfect for teams and organizations!",
+        "button": {
+          "title": "Get LingoKey",
+          "url": "/#pricing",
+          "icon": "RiFlashlightFill"
+        },
+        "product_id": "enterprise-monthly",
+        "product_name": "LingoKey Enterprise Monthly",
+        "credits": 999999,
+        "valid_months": 1,
+        "group": "monthly"
+      },
+      {
+        "title": "Basic",
+        "description": "Perfect for casual learners starting their language journey.",
+        "features_title": "Includes",
+        "features": [
+          "500 AI interactions per month",
+          "The Natural Rephraser",
+          "The Native Explainer",
+          "The Expression Learner",
+          "Basic progress tracking",
+          "Email support",
+          "Mobile & web access"
+        ],
+        "interval": "year",
+        "amount": 9588,
+        "currency": "USD",
+        "price": "$7.99",
+        "original_price": "$9.99",
+        "unit": "/ month",
+        "is_featured": false,
+        "tip": "Save 20% with annual billing!",
+        "button": {
+          "title": "Get LingoKey",
+          "url": "/#pricing",
+          "icon": "RiFlashlightFill"
+        },
+        "product_id": "basic-yearly",
+        "product_name": "LingoKey Basic Annually",
+        "credits": 6000,
+        "valid_months": 12,
+        "group": "yearly"
+      },
+      {
+        "title": "Pro",
+        "description": "Ideal for serious learners who want to master fluency.",
+        "label": "Popular",
+        "features_title": "Everything in Basic, plus",
+        "features": [
+          "2,000 AI interactions per month",
+          "Advanced conversation practice",
+          "Personalized learning paths",
+          "Detailed progress analytics",
+          "Priority support",
+          "Offline mode access",
+          "Custom vocabulary lists",
+          "Export learning history"
+        ],
+        "interval": "year",
+        "amount": 19188,
+        "currency": "USD",
+        "price": "$15.99",
+        "original_price": "$19.99",
+        "unit": "/ month",
+        "is_featured": true,
+        "tip": "Save 20% with annual billing - Most popular!",
+        "button": {
+          "title": "Get LingoKey",
+          "url": "/#pricing",
+          "icon": "RiFlashlightFill"
+        },
+        "product_id": "pro-yearly",
+        "product_name": "LingoKey Pro Annually",
+        "credits": 24000,
+        "valid_months": 12,
+        "group": "yearly"
+      },
+      {
+        "title": "Enterprise",
+        "description": "For teams and organizations seeking comprehensive language training.",
+        "features_title": "Everything in Pro, plus",
+        "features": [
+          "Unlimited AI interactions per month",
+          "Team management dashboard",
+          "Custom learning modules",
+          "Advanced analytics & reporting",
+          "API access for integrations",
+          "Dedicated account manager",
+          "24/7 priority support",
+          "White-label options"
+        ],
+        "interval": "year",
+        "amount": 95988,
+        "currency": "USD",
+        "price": "$79.99",
+        "original_price": "$99.99",
+        "unit": "/ month",
+        "is_featured": false,
+        "tip": "Save 20% with annual billing - Perfect for teams!",
+        "button": {
+          "title": "Get LingoKey",
+          "url": "/#pricing",
+          "icon": "RiFlashlightFill"
+        },
+        "product_id": "enterprise-yearly",
+        "product_name": "LingoKey Enterprise Annually",
+        "credits": 999999,
+        "valid_months": 12,
+        "group": "yearly"
+      }
+    ]
+  }
+}
