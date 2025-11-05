@@ -105,12 +105,30 @@ export function createAIClient(provider?: AIProvider, model?: string): OpenAI {
 export class AIService {
   private currentConfig: AIConfig | null = null;
   private client: OpenAI | null = null;
+  private preferredProvider?: AIProvider;
+  private preferredModel?: string;
 
-  constructor() {
+  constructor(provider?: AIProvider, model?: string) {
+    this.preferredProvider = provider;
+    this.preferredModel = model;
     this.initializeService();
   }
 
   private initializeService() {
+    // If a preferred provider was provided and has a configured API key, use it first
+    if (this.preferredProvider) {
+      const config = getAIConfig(this.preferredProvider, this.preferredModel);
+      if (config.apiKey) {
+        this.currentConfig = config;
+        this.client = new OpenAI({
+          apiKey: config.apiKey,
+          baseURL: config.baseURL,
+        });
+        return;
+      }
+    }
+
+    // Otherwise, fall back to the next available provider in priority order
     this.currentConfig = getNextAvailableConfig();
     if (this.currentConfig) {
       this.client = new OpenAI({
@@ -129,21 +147,47 @@ export class AIService {
       stream?: boolean;
     }
   ): Promise<string> {
-    // Try DeepSeek first
-    const result = await this.tryProvider("deepseek", messages, options);
-    if (result) return result;
+    // If a preferred provider was specified, prioritize it first
+    if (this.preferredProvider) {
+      if (this.preferredProvider === "openrouter") {
+        const preferredOpenRouter = await this.tryOpenRouterModels(
+          messages,
+          options
+        );
+        if (preferredOpenRouter) return preferredOpenRouter;
+      } else {
+        const preferred = await this.tryProvider(
+          this.preferredProvider,
+          messages,
+          options
+        );
+        if (preferred) return preferred;
+      }
+    }
 
-    // Try OpenRouter with free models
-    const openRouterResult = await this.tryOpenRouterModels(messages, options);
-    if (openRouterResult) return openRouterResult;
+    // Try DeepSeek first (unless already tried as preferred)
+    if (this.preferredProvider !== "deepseek") {
+      const result = await this.tryProvider("deepseek", messages, options);
+      if (result) return result;
+    }
 
-    // Try Zhipu AI
-    const zhipuResult = await this.tryProvider("zhipu", messages, options);
-    if (zhipuResult) return zhipuResult;
+    // Try OpenRouter with free models (unless already tried as preferred)
+    if (this.preferredProvider !== "openrouter") {
+      const openRouterResult = await this.tryOpenRouterModels(messages, options);
+      if (openRouterResult) return openRouterResult;
+    }
 
-    // Finally try OpenAI
-    const openaiResult = await this.tryProvider("openai", messages, options);
-    if (openaiResult) return openaiResult;
+    // Try Zhipu AI (unless already tried as preferred)
+    if (this.preferredProvider !== "zhipu") {
+      const zhipuResult = await this.tryProvider("zhipu", messages, options);
+      if (zhipuResult) return zhipuResult;
+    }
+
+    // Finally try OpenAI (unless already tried as preferred)
+    if (this.preferredProvider !== "openai") {
+      const openaiResult = await this.tryProvider("openai", messages, options);
+      if (openaiResult) return openaiResult;
+    }
 
     throw new Error(
       "All AI providers failed. Please check your API configurations."
@@ -169,13 +213,13 @@ export class AIService {
 
       console.log(`Trying ${provider} with model: ${config.model}`);
 
-      const completion = await client.chat.completions.create({
+      const completion = (await client.chat.completions.create({
         model: config.model,
         messages,
         temperature: options?.temperature || 0.7,
         max_tokens: options?.maxTokens || 2000,
         stream: options?.stream || false,
-      });
+      })) as OpenAI.Chat.Completions.ChatCompletion;
 
       const result = completion.choices[0]?.message?.content || "";
       if (result) {
@@ -209,13 +253,13 @@ export class AIService {
 
         console.log(`Trying OpenRouter with model: ${config.model}`);
 
-        const completion = await client.chat.completions.create({
+        const completion = (await client.chat.completions.create({
           model: config.model,
           messages,
           temperature: options?.temperature || 0.7,
           max_tokens: options?.maxTokens || 2000,
           stream: options?.stream || false,
-        });
+        })) as OpenAI.Chat.Completions.ChatCompletion;
 
         const result = completion.choices[0]?.message?.content || "";
         if (result) {

@@ -150,7 +150,6 @@ Provide an explanation, exactly 3 synonyms, exactly 3 antonyms, and exactly 2 ex
 ${text}`;
     }
   }
-  }
 }
 
 export async function POST(request: NextRequest) {

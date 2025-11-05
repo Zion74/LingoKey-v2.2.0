@@ -175,7 +175,6 @@ Analyze the user's English text for naturalness. Provide a naturalness judgment,
 ${text}`;
     }
   }
-  }
 }
 
 export async function POST(request: NextRequest) {
@@ -208,7 +207,7 @@ export async function POST(request: NextRequest) {
     // Generate prompt
     const systemPrompt = generateRephraserPrompt(
       body.text,
-      body.targetLanguage || "English"
+      body.language || "English"
     );
 
     // Call AI service

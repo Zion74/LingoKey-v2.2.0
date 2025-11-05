@@ -99,7 +99,7 @@ export default function AiFunctions({ aiFunctions, disabled = false }: AiFunctio
       userLevel: selectedLevel,
       motherTongue: selectedMotherTongue,
       explanationLanguage: selectedExplanationLanguage,
-      disabled: aiFunctions.disabled
+      disabled: disabled
     };
 
     switch (selectedFunction) {
@@ -136,7 +136,7 @@ export default function AiFunctions({ aiFunctions, disabled = false }: AiFunctio
               {t("ai_functions.target_language")}
             </label>
             <LanguageSelector
-              languages={aiFunctions.languages}
+              languages={aiFunctions.languages || []}
               selectedLanguage={selectedLanguage}
               onLanguageChange={handleLanguageChange}
               disabled={disabled}
@@ -177,7 +177,7 @@ export default function AiFunctions({ aiFunctions, disabled = false }: AiFunctio
         
         {/* 第二排：AI功能选择 */}
         <FunctionSelector
-          functions={aiFunctions.functions}
+          functions={aiFunctions.functions || []}
           selectedFunction={selectedFunction}
           onFunctionChange={handleFunctionChange}
           disabled={disabled}
