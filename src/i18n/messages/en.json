@@ -151,5 +151,38 @@
     "description": "Master authentic English and Chinese expressions in an immersive AI environment. Build real confidence through native-level feedback and intelligent learning.",
     "cta_primary": "Start Learning Now",
     "cta_secondary": "See How It Works"
+  },
+  "ai_functions": {
+    "title": "AI-Powered Language Learning Tools",
+    "subtitle": "Transform your language learning experience",
+    "description": "Choose from our suite of intelligent tools designed to help you master natural expressions, understand complex concepts, and practice real-world usage.",
+    "target_language": "Target Language",
+    "your_level": "Your Level",
+    "mother_tongue": "Mother Tongue",
+    "explanation_language": "Explanation Language",
+    "languages": [
+      {
+        "value": "chinese",
+        "label": "中文"
+      },
+      {
+        "value": "english",
+        "label": "English"
+      }
+    ],
+    "functions": [
+      {
+        "value": "rephraser",
+        "label": "The Natural Rephraser"
+      },
+      {
+        "value": "explainer",
+        "label": "The Native Explainer"
+      },
+      {
+        "value": "learner",
+        "label": "The Expression Learner"
+      }
+    ]
   }
 }

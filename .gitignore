@@ -44,3 +44,7 @@ wrangler.toml
 supabase
 .*next
 .source
+
+.history
+.env
+.env.development

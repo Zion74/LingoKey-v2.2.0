@@ -2,19 +2,17 @@ import React, { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Textarea } from "@/components/ui/textarea";
 import { Clipboard, X } from "lucide-react";
-import { AIFunctionConfig } from "@/types/blocks/ai-functions";
-
-interface LearnerInterfaceProps {
-  language: string;
-  config?: AIFunctionConfig;
-  disabled?: boolean;
-}
+import { AIFunctionInterfaceProps } from "@/types/blocks/ai-functions";
+import { MarkdownRenderer } from "@/components/ui/markdown-renderer";
 
 export function LearnerInterface({ 
   language, 
+  userLevel,
+  motherTongue,
+  explanationLanguage,
   config, 
   disabled = false 
-}: LearnerInterfaceProps) {
+}: AIFunctionInterfaceProps) {
   const [inputText, setInputText] = useState("");
   const [userSentence, setUserSentence] = useState("");
   const [teachingResult, setTeachingResult] = useState<string | null>(null);
@@ -49,63 +47,89 @@ export function LearnerInterface({
     setCheckResult(null);
   };
 
-  const handleTeach = () => {
+  const handleTeach = async () => {
+    if (!inputText.trim()) return;
+    
     setIsTeaching(true);
     setCheckResult(null);
-    // 模拟API调用
-    setTimeout(() => {
-      const output =
-        language === "chinese"
-          ? `含义和语境：
-"Piece of cake" 意思是某事非常容易完成。这是一个非正式的表达，常用于日常对话中。
-
-真实场景：
-1. 当别人问你能否处理一个简单任务时
-2. 向朋友描述一场简单的考试
-3. 安慰担心某个任务的人，告诉他们其实很简单
-
-练习题：
-请用"piece of cake"造一个句子，描述你觉得容易做的事情。`
-          : `Meaning & Context:
-"Break the ice" means to make people feel more relaxed in a social situation, especially at the beginning of a meeting or conversation.
-
-Real-world scenarios:
-1. Starting a business meeting with small talk
-2. Introducing yourself to strangers at a networking event
-3. Beginning a presentation with a light joke or story
-
-Practice Prompt:
-Create a sentence using "break the ice" to describe how you would start a conversation with someone new.`;
-
-      setTeachingResult(output);
+    setTeachingResult(null);
+    
+    try {
+      const response = await fetch('/api/ai/teach-expression', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({
+          expression: inputText.trim(),
+          language: language === 'chinese' ? 'zh' : 'en'
+        }),
+      });
+      
+      if (!response.ok) {
+        throw new Error(`HTTP error! status: ${response.status}`);
+      }
+      
+      const data = await response.json();
+      
+      if (data.success && data.content) {
+        setTeachingResult(data.content);
+      } else {
+        throw new Error(data.error || 'Failed to get response from AI service');
+      }
+    } catch (error) {
+      console.error('Error calling teach-expression API:', error);
+      const errorMessage = language === 'chinese'
+        ? '处理请求时出现错误，请稍后重试。'
+        : 'An error occurred while processing your request. Please try again later.';
+      setTeachingResult(errorMessage);
+    } finally {
       setIsTeaching(false);
-    }, 1500);
+    }
   };
 
-  const handleCheck = () => {
+  const handleCheck = async () => {
+    if (!userSentence.trim() || !inputText.trim()) return;
+    
     setIsChecking(true);
-    // 模拟API调用
-    setTimeout(() => {
-      const feedback =
-        language === "chinese"
-          ? `反馈：
-很好！你的句子语法正确，用法恰当。可以尝试添加更多具体细节来让句子更生动。
-
-改进建议：
-• 添加时间背景
-• 描述具体情况
-• 解释为什么觉得容易`
-          : `Feedback:
-Great job! Your sentence is grammatically correct and uses the expression appropriately. Consider adding more specific details to make it more vivid.
-
-Improvement suggestions:
-• Add time context
-• Describe specific situation
-• Explain why it was easy`;
-
-      setCheckResult(feedback);
+    setCheckResult(null);
+    
+    try {
+      const response = await fetch('/api/ai/learner', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({
+          expression: inputText.trim(),
+          userSentence: userSentence.trim(),
+          language: language === 'chinese' ? 'zh' : 'en',
+          userLevel: userLevel,
+          motherTongue: motherTongue,
+          explanationLanguage: explanationLanguage
+        }),
+      });
+      
+      if (!response.ok) {
+        throw new Error(`HTTP error! status: ${response.status}`);
+      }
+      
+      const data = await response.json();
+      
+      if (data.success && data.content) {
+        setCheckResult(data.content);
+      } else {
+        throw new Error(data.error || 'Failed to get response from AI service');
+      }
+    } catch (error) {
+      console.error('Error calling check-practice API:', error);
+      const errorMessage = language === 'chinese'
+        ? '处理请求时出现错误，请稍后重试。'
+        : 'An error occurred while processing your request. Please try again later.';
+      setCheckResult(errorMessage);
+    } finally {
       setIsChecking(false);
-    }, 1000);
+    }
   };
 
   return (
@@ -182,11 +206,15 @@ Improvement suggestions:
 
       {/* Output Section */}
       <div className="flex-1 p-6 overflow-y-auto">
-        <div className="text-muted-foreground whitespace-pre-line">
-          {checkResult ||
-            teachingResult ||
-            currentExample.output}
-        </div>
+        {checkResult ? (
+          <MarkdownRenderer content={checkResult} />
+        ) : teachingResult ? (
+          <MarkdownRenderer content={teachingResult} />
+        ) : (
+          <div className="text-muted-foreground whitespace-pre-line">
+            {currentExample.output}
+          </div>
+        )}
       </div>
     </div>
   );

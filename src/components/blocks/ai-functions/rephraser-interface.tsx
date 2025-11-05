@@ -2,19 +2,17 @@ import React, { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Textarea } from "@/components/ui/textarea";
 import { Clipboard, X } from "lucide-react";
-import { AIFunctionConfig } from "@/types/blocks/ai-functions";
-
-interface RephraserInterfaceProps {
-  language: string;
-  config?: AIFunctionConfig;
-  disabled?: boolean;
-}
+import { AIFunctionInterfaceProps } from "@/types/blocks/ai-functions";
+import { MarkdownRenderer } from "@/components/ui/markdown-renderer";
 
 export function RephraserInterface({ 
   language, 
+  userLevel,
+  motherTongue,
+  explanationLanguage,
   config, 
   disabled = false 
-}: RephraserInterfaceProps) {
+}: AIFunctionInterfaceProps) {
   const [inputText, setInputText] = useState("");
   const [result, setResult] = useState<string | null>(null);
   const [isLoading, setIsLoading] = useState(false);
@@ -44,44 +42,47 @@ export function RephraserInterface({
     setResult(null);
   };
 
-  const handleRephrase = () => {
+  const handleRephrase = async () => {
+    if (!inputText.trim()) return;
+    
     setIsLoading(true);
-    // 模拟API调用
-    setTimeout(() => {
-      const output =
-        language === "chinese"
-          ? `自然度：较不自然
-
-总体反馈：原文表达比较简单，可以使用更丰富的词汇和表达方式。
-
-润色建议：
-
-1. 这款产品性能卓越，让我印象深刻。
-   解释：使用了更正式的词汇
-
-2. 这个工具真的很实用，我非常喜欢。
-   解释：语气更自然
-
-3. 这东西质量很棒，用起来很舒服。
-   解释：表达更生动`
-          : `Naturalness: Somewhat unnatural
-
-Overall feedback: The original text is quite simple and could benefit from more varied vocabulary.
-
-Suggestions:
-
-1. This product is outstanding and I'm thoroughly impressed.
-   Explanation: More sophisticated vocabulary
-
-2. This tool is incredibly useful - I absolutely love it.
-   Explanation: More natural tone
-
-3. This item is fantastic and works like a charm.
-   Explanation: More vivid expression`;
-
-      setResult(output);
+    setResult(null);
+    
+    try {
+      const response = await fetch('/api/ai/rephraser', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({
+          text: inputText.trim(),
+          language: language === 'chinese' ? 'zh' : 'en',
+          userLevel: userLevel,
+          motherTongue: motherTongue,
+          explanationLanguage: explanationLanguage
+        }),
+      });
+      
+      if (!response.ok) {
+        throw new Error(`HTTP error! status: ${response.status}`);
+      }
+      
+      const data = await response.json();
+      
+      if (data.success && data.markdown) {
+        setResult(data.markdown);
+      } else {
+        throw new Error(data.error || 'Failed to get response from AI service');
+      }
+    } catch (error) {
+      console.error('Error calling rephraser API:', error);
+      const errorMessage = language === 'chinese'
+        ? '处理请求时出现错误，请稍后重试。'
+        : 'An error occurred while processing your request. Please try again later.';
+      setResult(errorMessage);
+    } finally {
       setIsLoading(false);
-    }, 1500);
+    }
   };
 
   return (
@@ -136,9 +137,13 @@ Suggestions:
 
       {/* Output Section */}
       <div className="flex-1 p-6 overflow-y-auto">
-        <div className="text-muted-foreground whitespace-pre-line">
-          {result || currentExample.output}
-        </div>
+        {result ? (
+          <MarkdownRenderer content={result} />
+        ) : (
+          <div className="text-muted-foreground whitespace-pre-line">
+            {currentExample.output}
+          </div>
+        )}
       </div>
     </div>
   );

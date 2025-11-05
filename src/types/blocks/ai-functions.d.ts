@@ -23,6 +23,15 @@ export interface AIFunctionConfig {
   };
 }
 
+export interface AIFunctionInterfaceProps {
+  language: string;
+  userLevel: string;
+  motherTongue: string;
+  explanationLanguage: string;
+  config?: AIFunctionConfig;
+  disabled?: boolean;
+}
+
 export interface AIFunctions {
   // disabled?: boolean;
   // name?: string;

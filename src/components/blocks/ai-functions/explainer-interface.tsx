@@ -2,19 +2,17 @@ import React, { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Textarea } from "@/components/ui/textarea";
 import { Clipboard, X } from "lucide-react";
-import { AIFunctionConfig } from "@/types/blocks/ai-functions";
-
-interface ExplainerInterfaceProps {
-  language: string;
-  config?: AIFunctionConfig;
-  disabled?: boolean;
-}
+import { AIFunctionInterfaceProps } from "@/types/blocks/ai-functions";
+import { MarkdownRenderer } from "@/components/ui/markdown-renderer";
 
 export function ExplainerInterface({ 
   language, 
+  userLevel,
+  motherTongue,
+  explanationLanguage,
   config, 
   disabled = false 
-}: ExplainerInterfaceProps) {
+}: AIFunctionInterfaceProps) {
   const [inputText, setInputText] = useState("");
   const [result, setResult] = useState<string | null>(null);
   const [isLoading, setIsLoading] = useState(false);
@@ -44,40 +42,47 @@ export function ExplainerInterface({
     setResult(null);
   };
 
-  const handleExplain = () => {
+  const handleExplain = async () => {
+    if (!inputText.trim()) return;
+    
     setIsLoading(true);
-    // 模拟API调用
-    setTimeout(() => {
-      const output =
-        language === "chinese"
-          ? `详细释义：
-指推迟或延后应该完成的事情，通常是因为不想做或觉得不愉快。
-
-同义词：
-延迟、拖延、推迟
-
-反义词：
-立即行动、迅速完成、及时处理
-
-例句：
-1. 我总是在写作业的时候拖延症发作。
-2. 不要在重要工作上procrastinate，这样会影响效率。`
-          : `Explanation:
-To delay or postpone doing something that should be done, often because you don't want to do it.
-
-Synonyms:
-delay, postpone, defer
-
-Antonyms:
-expedite, hasten, advance
-
-Examples:
-1. I tend to procrastinate when it comes to difficult tasks.
-2. Don't procrastinate on important deadlines - plan ahead.`;
-
-      setResult(output);
+    setResult(null);
+    
+    try {
+      const response = await fetch('/api/ai/explainer', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({
+          text: inputText.trim(),
+          language: language === 'chinese' ? 'zh' : 'en',
+          userLevel: userLevel,
+          motherTongue: motherTongue,
+          explanationLanguage: explanationLanguage
+        }),
+      });
+      
+      if (!response.ok) {
+        throw new Error(`HTTP error! status: ${response.status}`);
+      }
+      
+      const data = await response.json();
+      
+      if (data.success && data.markdown) {
+        setResult(data.markdown);
+      } else {
+        throw new Error(data.error || 'Failed to get response from AI service');
+      }
+    } catch (error) {
+      console.error('Error calling explainer API:', error);
+      const errorMessage = language === 'chinese'
+        ? '处理请求时出现错误，请稍后重试。'
+        : 'An error occurred while processing your request. Please try again later.';
+      setResult(errorMessage);
+    } finally {
       setIsLoading(false);
-    }, 1500);
+    }
   };
 
   return (
@@ -132,9 +137,13 @@ Examples:
 
       {/* Output Section */}
       <div className="flex-1 p-6 overflow-y-auto">
-        <div className="text-muted-foreground whitespace-pre-line">
-          {result || currentExample.output}
-        </div>
+        {result ? (
+          <MarkdownRenderer content={result} />
+        ) : (
+          <div className="text-muted-foreground whitespace-pre-line">
+            {currentExample.output}
+          </div>
+        )}
       </div>
     </div>
   );

@@ -143,5 +143,38 @@
     "contact_tip": "其他联系方式",
     "rating_tip": "您对 LingoKey 的AI语言学习体验如何？",
     "placeholder": "分享您的学习体验和建议..."
+  },
+  "ai_functions": {
+    "title": "AI智能语言学习工具",
+    "subtitle": "变革您的语言学习体验",
+    "description": "从我们的智能工具套件中选择，帮助您掌握自然表达、理解复杂概念并练习实际应用。",
+    "target_language": "目标语言",
+    "your_level": "您的水平",
+    "mother_tongue": "母语",
+    "explanation_language": "解释语言",
+    "languages": [
+      {
+        "value": "chinese",
+        "label": "中文"
+      },
+      {
+        "value": "english",
+        "label": "English"
+      }
+    ],
+    "functions": [
+      {
+        "value": "rephraser",
+        "label": "智能润色师"
+      },
+      {
+        "value": "explainer",
+        "label": "母语释义师"
+      },
+      {
+        "value": "learner",
+        "label": "地道表达学习器"
+      }
+    ]
   }
 }
