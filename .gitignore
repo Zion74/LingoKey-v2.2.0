@@ -45,6 +45,6 @@ supabase
 .*next
 .source
 
-.history
+.history/
 .env
 .env.development
